@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "redshield",
+  "version": "1.0.0",
+  "name": "Red Shield",
+  "description": "Disabled shields turn see-through red.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.redshield.RedShield"
+    ]
+  },
+  "mixins": [
+    "redshield.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}

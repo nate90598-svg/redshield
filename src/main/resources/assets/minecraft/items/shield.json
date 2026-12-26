@@ -1,0 +1,22 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "redshield:disabled",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "redshield:item/red"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:using_item",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "redshield:item/clear_blocking"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "redshield:item/clear"
+      }
+    }
+  }
+}

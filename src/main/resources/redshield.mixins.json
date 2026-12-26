@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.redshield.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PropertiesAccessor",
+    "SoundMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
